@@ -1,0 +1,249 @@
+INFOSYS LIMITED
+Business Responsibility and Sustainability Report (BRSR) - FY 2023
+
+========================================================================
+SECTION A: GENERAL DISCLOSURES
+========================================================================
+
+Company Overview:
+Infosys Limited is a global leader in next-generation digital services and consulting.
+CIN: L85110KA1981PLC013115
+Registered Office: Electronics City, Hosur Road, Bengaluru - 560 100, Karnataka, India
+Products and Services: IT services, consulting, and business process management.
+Markets Served: Domestic and international markets across 56 countries.
+
+Employees and Workers:
+Total permanent employees: 343,234
+Male employees: 213,000 (62%)
+Female employees: 130,234 (38%)
+Total contractual workers: 12,400
+Differently abled employees: 892
+
+Employee Turnover:
+Voluntary attrition rate: 17.3% (annualized)
+Turnover by gender: Male 16.1%, Female 19.4%
+
+Business Activities:
+IT Services contributes 94% of total turnover.
+Business Process Management contributes 6% of total turnover.
+
+========================================================================
+SECTION B: MANAGEMENT AND PROCESS DISCLOSURES
+========================================================================
+
+Governance Structures:
+The Board of Directors oversees ESG strategy through the Risk and Audit Committee.
+ESG Council comprising CXO-level members meets quarterly to review sustainability targets.
+Infosys has adopted policies for all 9 NGRBC principles.
+
+Risk and Opportunity Identification:
+A formal materiality assessment was conducted in FY23 engaging 5,000+ stakeholders.
+Material topics identified: Climate change, data privacy, talent retention, supply chain.
+
+ESG Targets:
+Carbon neutral by 2040 (committed).
+Water positive by 2030 (committed).
+Zero waste to landfill by 2030 (committed).
+
+Training and Awareness:
+All employees completed mandatory ESG and Code of Conduct training in FY23.
+Average training hours per employee: 49 hours per year.
+
+Internal Audit:
+Annual ESG audits conducted by KPMG (third-party assurance).
+No material non-compliance issues identified.
+
+========================================================================
+SECTION C: PRINCIPLE-WISE PERFORMANCE DISCLOSURES
+========================================================================
+
+------------------------------------------------------------------------
+PRINCIPLE 1: ETHICAL CONDUCT
+------------------------------------------------------------------------
+
+Anti-corruption and Anti-bribery Policy:
+Infosys has a comprehensive Anti-Bribery and Anti-Corruption (ABAC) Policy covering
+all employees, contractors, and third parties globally.
+The policy is reviewed annually by the Audit Committee.
+
+Ethics Violations:
+Number of complaints on ethics violations received: 312
+Number resolved: 298
+Number pending: 14
+Whistle-blower mechanism: Available 24x7 via Ethics Hotline and web portal.
+All whistle-blower complaints are investigated within 30 days.
+
+Legal Non-Compliance:
+No fines or penalties for legal non-compliance were imposed during FY2023.
+Zero instances of anti-competitive behavior recorded.
+
+Anti-corruption Training:
+100% of employees completed ABAC training in FY23.
+Training covers bribery, gifts and hospitality, conflict of interest, and third-party risk.
+
+------------------------------------------------------------------------
+PRINCIPLE 2: SUSTAINABLE PRODUCTS AND SERVICES
+------------------------------------------------------------------------
+
+R&D Spend:
+R&D expenditure on sustainable technologies: INR 842 crore (2.1% of revenue).
+Focus areas: Green AI, energy-efficient cloud computing, sustainable software engineering.
+
+Recycled Materials:
+Percentage of recycled/reclaimed input materials: 34% (hardware procurement).
+Extended Producer Responsibility (EPR) program active for e-waste: 1,240 metric tons recycled.
+
+Product Recalls:
+Zero product recalls during FY2023.
+
+------------------------------------------------------------------------
+PRINCIPLE 3: EMPLOYEE WELLBEING
+------------------------------------------------------------------------
+
+Employee Benefits:
+Health insurance coverage: 100% of permanent employees and their families.
+Accident insurance: 100% of permanent employees.
+Parental leave: Available to all employees (maternity 26 weeks, paternity 5 days).
+Retirement benefits (PF/Gratuity): 100% of eligible employees.
+
+Safety Performance:
+Lost Time Injury Frequency Rate (LTIFR): 0.02 per million hours worked.
+Total recordable incidents: 18 across all global locations.
+Fatalities: Zero fatalities recorded in FY2023.
+Health and Safety Management System: ISO 45001 certified across all major campuses.
+
+Formal Agreements:
+68% of employees covered under formal employment agreements.
+Works council consultations held in 12 countries.
+
+------------------------------------------------------------------------
+PRINCIPLE 4: STAKEHOLDER ENGAGEMENT
+------------------------------------------------------------------------
+
+Key Stakeholder Groups:
+Employees, investors, clients, suppliers, communities, regulators, and NGOs.
+
+Channels of Communication:
+Annual General Meeting, investor calls, employee town halls, supplier audits,
+community programs, social media, and sustainability reports.
+
+Frequency of Engagement:
+Employees: Continuous (pulse surveys, town halls quarterly).
+Investors: Quarterly earnings calls + Annual Report.
+Suppliers: Annual ESG assessments.
+Communities: Monthly CSR program reviews.
+
+------------------------------------------------------------------------
+PRINCIPLE 5: HUMAN RIGHTS
+------------------------------------------------------------------------
+
+Human Rights Policy:
+Infosys has a formal Human Rights Policy aligned with UN Guiding Principles.
+Policy covers forced labor, child labor, discrimination, and freedom of association.
+
+Training on Human Rights:
+100% of employees trained on human rights in FY2023.
+Supply chain partners assessed for human rights compliance: 340 suppliers audited.
+
+Minimum Wages:
+100% compliance with minimum wage laws across all jurisdictions.
+No instances of child labor or forced labor identified.
+
+Value Chain Assessment:
+Human rights due diligence conducted across Tier 1 suppliers (340 suppliers).
+12 corrective action plans issued to suppliers; all resolved within 6 months.
+
+------------------------------------------------------------------------
+PRINCIPLE 6: ENVIRONMENT
+------------------------------------------------------------------------
+
+GHG Emissions:
+Scope 1 GHG Emissions: 24,580 tCO2e (direct emissions from owned facilities).
+Scope 2 GHG Emissions: 18,920 tCO2e (market-based, from purchased electricity).
+Scope 3 GHG Emissions: 2,14,000 tCO2e (business travel, employee commute, supply chain).
+GHG intensity: 3.2 tCO2e per INR crore of revenue.
+Carbon offset: 1,20,000 tCO2e offset through verified renewable energy certificates (RECs).
+
+Energy Consumption:
+Total energy consumption: 8,42,000 GJ (FY2023).
+Energy from renewable sources: 52% of total electricity consumption.
+Energy intensity: 112 GJ per INR crore of revenue.
+Solar energy generated on-campus: 18.4 MW installed capacity.
+
+Water:
+Total water withdrawal: 38,40,000 KL (FY2023).
+Sources: Municipal water (72%), groundwater (18%), rainwater harvesting (10%).
+Water recycled and reused: 22,00,000 KL (57% recycling rate).
+Water intensity: 512 KL per INR crore of revenue.
+Water positive status: On track for 2030 target; 1.3x water positive in FY23.
+
+Waste:
+Total waste generated: 18,420 metric tons.
+Waste recycled: 14,200 metric tons (77%).
+Waste sent to landfill: 820 metric tons (4%).
+E-waste recycled: 1,240 metric tons through certified recyclers.
+Hazardous waste: 42 metric tons, disposed through authorized facilities.
+
+Air Emissions:
+NOx: 18.4 metric tons.
+SOx: 6.2 metric tons.
+Particulate Matter (PM): 3.1 metric tons.
+All emissions within CPCB-prescribed limits.
+
+Environmental Compliance:
+Zero environmental violations or regulatory penalties in FY2023.
+All campuses hold ISO 14001 Environmental Management System certification.
+
+Biodiversity:
+Biodiversity impact assessment conducted for 3 major campuses near ecologically sensitive areas.
+14,200 trees planted under green campus initiative in FY2023.
+
+------------------------------------------------------------------------
+PRINCIPLE 7: POLICY ADVOCACY
+------------------------------------------------------------------------
+
+Trade Associations:
+Member of NASSCOM, CII, FICCI, and Global e-Sustainability Initiative (GeSI).
+Infosys actively participates in policy advocacy on digital inclusion and climate.
+
+Anti-competitive Conduct:
+Zero complaints of anti-competitive or monopolistic conduct received in FY2023.
+
+------------------------------------------------------------------------
+PRINCIPLE 8: INCLUSIVE GROWTH
+------------------------------------------------------------------------
+
+CSR Spend:
+Total CSR expenditure: INR 385 crore (FY2023).
+Beneficiaries reached: 7.2 million people.
+Focus areas: Education (Infosys Foundation), rural development, healthcare.
+
+Social Impact Assessments:
+Third-party social impact assessment conducted for all major CSR programs.
+Infosys Springboard: 10 million learners trained in digital skills.
+
+Procurement from MSMEs:
+32% of total procurement sourced from MSMEs and small producers.
+
+------------------------------------------------------------------------
+PRINCIPLE 9: CONSUMER RESPONSIBILITY
+------------------------------------------------------------------------
+
+Customer Complaint Mechanism:
+Formal client grievance redressal system with 48-hour response SLA.
+Client satisfaction score (CSAT): 88/100 (FY2023).
+Number of data privacy complaints received: 4; all resolved within 30 days.
+
+Data Privacy and Cyber Security:
+ISO 27001 certified across all delivery centers.
+GDPR compliance: Full compliance verified by external audit.
+Zero data breaches resulting in regulatory penalties in FY2023.
+Cyber security investments: INR 620 crore in FY2023.
+
+Product Labeling:
+All software products and platforms carry accessibility and security compliance labels.
+Consumer satisfaction surveys conducted bi-annually across all major accounts.
+
+========================================================================
+END OF BRSR REPORT - INFOSYS LIMITED FY2023
+========================================================================

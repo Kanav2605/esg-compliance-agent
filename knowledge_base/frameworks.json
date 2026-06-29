@@ -1,0 +1,265 @@
+{
+  "BRSR": {
+    "full_name": "Business Responsibility and Sustainability Reporting",
+    "jurisdiction": "India",
+    "mandatory_for": "Top 1000 listed companies by market cap (SEBI)",
+    "sections": {
+      "Section_A": {
+        "title": "General Disclosures",
+        "requirements": [
+          "Company overview and CIN",
+          "Products and services description",
+          "Number of locations (plants, offices)",
+          "Markets served (domestic/export)",
+          "Employee and worker count by gender and category",
+          "Differently abled employees count",
+          "Participation/inclusion/women in workforce",
+          "Turnover rate by gender and category",
+          "Complaints filed by employees",
+          "Details of business activities (% turnover contributing)"
+        ]
+      },
+      "Section_B": {
+        "title": "Management and Process Disclosures",
+        "requirements": [
+          "Policy adoption for each NGRBC principle",
+          "Governance structures for ESG",
+          "Risk and opportunity identification process",
+          "Materiality assessment",
+          "ESG targets and performance tracking",
+          "Training and awareness on ESG principles",
+          "Internal audit / compliance mechanism"
+        ]
+      },
+      "Section_C": {
+        "title": "Principle-wise Performance Disclosures",
+        "principles": {
+          "P1": {
+            "title": "Ethical Conduct",
+            "essential_indicators": [
+              "Anti-corruption and anti-bribery policy",
+              "Number of complaints on ethics violations",
+              "Fines/penalties for legal non-compliance"
+            ],
+            "leadership_indicators": [
+              "Details of anti-corruption training",
+              "Whistle-blower policy coverage"
+            ]
+          },
+          "P2": {
+            "title": "Sustainable Products and Services",
+            "essential_indicators": [
+              "R&D spend on sustainable technologies",
+              "% of recycled/reclaimed input materials",
+              "Product recall details",
+              "Extended producer responsibility"
+            ]
+          },
+          "P3": {
+            "title": "Employee Wellbeing",
+            "essential_indicators": [
+              "Employee benefit coverage (health, accident, parental)",
+              "Retirement benefit coverage",
+              "% employees covered under formal agreements",
+              "Safety-related incidents (LTIFR, fatalities)",
+              "Health and safety management system certification"
+            ]
+          },
+          "P4": {
+            "title": "Stakeholder Engagement",
+            "essential_indicators": [
+              "Key stakeholder groups identified",
+              "Channels of communication with stakeholders",
+              "Frequency of engagement"
+            ]
+          },
+          "P5": {
+            "title": "Human Rights",
+            "essential_indicators": [
+              "Training on human rights",
+              "Minimum wages compliance",
+              "Child labor / forced labor policy",
+              "Assessment of value chain for human rights"
+            ]
+          },
+          "P6": {
+            "title": "Environment",
+            "essential_indicators": [
+              "Scope 1 GHG emissions (tCO2e)",
+              "Scope 2 GHG emissions (tCO2e)",
+              "Total energy consumption (GJ)",
+              "Energy intensity per rupee of turnover",
+              "Water withdrawal by source (KL)",
+              "Water intensity",
+              "Waste generated (metric tons) by category",
+              "Waste management practices",
+              "Air emissions (NOx, SOx, PM)",
+              "Environmental compliance violations"
+            ],
+            "leadership_indicators": [
+              "Scope 3 GHG emissions",
+              "Life cycle assessments",
+              "Water-positive initiatives",
+              "Biodiversity impact assessment"
+            ]
+          },
+          "P7": {
+            "title": "Policy Advocacy",
+            "essential_indicators": [
+              "Trade associations membership",
+              "Anti-competitive conduct complaints"
+            ]
+          },
+          "P8": {
+            "title": "Inclusive Growth",
+            "essential_indicators": [
+              "Social impact assessments",
+              "CSR projects and spend",
+              "% procurement from MSMEs/small producers"
+            ]
+          },
+          "P9": {
+            "title": "Consumer Responsibility",
+            "essential_indicators": [
+              "Customer complaint mechanisms",
+              "Product labeling and safety information",
+              "Data privacy and cyber-security policy",
+              "Consumer satisfaction surveys"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "CSRD": {
+    "full_name": "Corporate Sustainability Reporting Directive",
+    "jurisdiction": "European Union",
+    "mandatory_for": "Large EU companies, listed SMEs, and non-EU companies with significant EU operations",
+    "standards": "European Sustainability Reporting Standards (ESRS)",
+    "sections": {
+      "ESRS_E1": {
+        "title": "Climate Change",
+        "requirements": [
+          "Transition plan for climate change mitigation",
+          "Gross Scope 1, 2, 3 GHG emissions",
+          "GHG intensity",
+          "Carbon removal and carbon credit usage",
+          "Internal carbon pricing",
+          "Climate-related physical and transition risks",
+          "Climate-related opportunities",
+          "CapEx and OpEx on climate transition"
+        ]
+      },
+      "ESRS_E2": {
+        "title": "Pollution",
+        "requirements": [
+          "Air pollutant emissions (NOx, SOx, NMVOC, PM)",
+          "Water pollutant discharges",
+          "Soil pollutant incidents",
+          "Substances of concern usage",
+          "Microplastics generated or used"
+        ]
+      },
+      "ESRS_E3": {
+        "title": "Water and Marine Resources",
+        "requirements": [
+          "Total water consumption (ML)",
+          "Water in water-stressed areas",
+          "Water recycled and reused",
+          "Water intensity metrics",
+          "Ocean and marine impact assessment"
+        ]
+      },
+      "ESRS_E4": {
+        "title": "Biodiversity and Ecosystems",
+        "requirements": [
+          "Impact on biodiversity-sensitive areas",
+          "Species at risk affected",
+          "Land use change",
+          "Nature-positive commitments"
+        ]
+      },
+      "ESRS_E5": {
+        "title": "Resource Use and Circular Economy",
+        "requirements": [
+          "Total material consumption",
+          "% recycled materials input",
+          "Waste generated and diverted",
+          "Products and materials at end of life",
+          "Circular economy strategy"
+        ]
+      },
+      "ESRS_S1": {
+        "title": "Own Workforce",
+        "requirements": [
+          "Headcount by gender, age, region",
+          "% permanent vs temporary contracts",
+          "Remuneration: CEO pay ratio, gender pay gap",
+          "Health & safety: TRIR, fatalities",
+          "Training hours per employee",
+          "Collective bargaining coverage %",
+          "Work-life balance policies"
+        ]
+      },
+      "ESRS_S2": {
+        "title": "Workers in Value Chain",
+        "requirements": [
+          "Supply chain human rights due diligence",
+          "Child and forced labor risk assessment",
+          "Supplier audits conducted",
+          "Corrective actions on suppliers"
+        ]
+      },
+      "ESRS_G1": {
+        "title": "Business Conduct",
+        "requirements": [
+          "Anti-corruption and anti-bribery policy",
+          "Confirmed corruption incidents",
+          "Lobbying disclosures",
+          "Payment practices (SME payment days)",
+          "Whistleblower protections"
+        ]
+      }
+    }
+  },
+  "SEC_Climate": {
+    "full_name": "SEC Climate-Related Disclosure Rules",
+    "jurisdiction": "United States",
+    "mandatory_for": "SEC-registered public companies",
+    "sections": {
+      "Governance": {
+        "requirements": [
+          "Board oversight of climate risks",
+          "Management's role in climate risk assessment",
+          "Climate expertise on board or management"
+        ]
+      },
+      "Strategy": {
+        "requirements": [
+          "Climate-related risks and opportunities identified",
+          "Short, medium, long-term horizon definitions",
+          "Actual and potential impacts on business model",
+          "Transition plan details",
+          "Scenario analysis used"
+        ]
+      },
+      "Risk_Management": {
+        "requirements": [
+          "Process to identify climate risks",
+          "Process to assess climate risk severity",
+          "Integration into overall enterprise risk management"
+        ]
+      },
+      "Metrics_Targets": {
+        "requirements": [
+          "Scope 1 and Scope 2 GHG emissions (mandatory for large accelerated filers)",
+          "Scope 3 GHG emissions (if material or targeted)",
+          "Climate-related targets and progress",
+          "CapEx and OpEx on climate-related activities",
+          "Percentage of revenue from carbon-related activities",
+          "Financial impact of severe weather events (if >1% of line item)"
+        ]
+      }
+    }
+  }
+}
