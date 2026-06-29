@@ -220,6 +220,6 @@ Priority Gaps:
 
 ## 👤 Author
 
-**Kanav** — ML & Data Science student, SustainAI Intern
+**Kanav** 
 - GitHub: github.com/Kanav2605
 - Kaggle: kaggle.com/kanavkaul
